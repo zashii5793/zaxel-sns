@@ -1,2 +1,3 @@
-*.mp4 filter=lfs diff=lfs merge=lfs -text
-*.mov filter=lfs diff=lfs merge=lfs -text
+# 動画は Git LFS に入れない（2026-12-08）
+# Buffer は raw.githubusercontent.com の URL から素材を取るが、LFS だとそこに動画ではなく目印のファイルしか置かれないため。
+# 1本 10MB 前後のショート動画だけを置く。大きな元素材はここに置かない。
