@@ -1,8 +1,9 @@
 # ZX-SNS-5 少人数でアプリを作る進め方（資料紹介「Claude Codeで何ができるのか」＋週1記事）
 - 投稿日時: 2026-12-10 07:30 JST
 - テーマ: AI活用
-- 媒体: X / Threads / はてな / note
+- 媒体: X / Threads / はてな / note（12-08 社長「X・Instagram・YouTube の3つ」で IG・YT を追加）
 - 資料: https://speakerdeck.com/zashii/chu-xin-zhe-xiang-ke-claude-codedehe-gadekirunoka （2026-02-28公開、15枚）
+- 素材: assets/reel_v4.mp4（zaxel-reels で作成、12-08）
 
 ### X
 移動の合間に、スマホから開発の指示を出す。設計からテストまで進めてくれる。
@@ -73,3 +74,17 @@ AIで開発、と聞くと身構える方も多いと思います。私自身、
 4. その工程で決まることを書く
 5. AIへの頼み方も工程ごとに変える（「この機能を作らないほうがよい理由を5つ」）
 6. まず何ができるのかを知るところから（資料リンク）
+
+### Instagram
+ZAXELでは Claude Code を開発の中心に使っています。社内の問い合わせに答える Inquira と、車の記録アプリ TrustCar も、少ない人数でこれを使って作りました。
+
+「AIで開発」と聞くと難しそうですが、まず何ができるのかを知るところからで十分です。初心者向けに15枚の資料にまとめました。
+
+資料は Speaker Deck（zashii）で公開しています。プロフィールの zaxel.co.jp からもたどれます。
+#ClaudeCode #生成AI #AI活用 #アプリ開発
+
+### YouTube
+タイトル: 【初心者向け】Claude Codeで何ができるのか
+AIが「答える」から「作業する」へ。初心者向けに15枚の資料にまとめました。
+https://speakerdeck.com/zashii/chu-xin-zhe-xiang-ke-claude-codedehe-gadekirunoka
+#Shorts #ClaudeCode #生成AI
