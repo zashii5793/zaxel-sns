@@ -1,4 +1,4 @@
-# ZX-SNS-27 社用車の車検・点検の日を、総務がカレンダーで調整している（TrustCar 機能紹介 1/8 法人）
+# ZX-SNS-27 社用車の車検・点検の日を、総務がカレンダーで調整している（TrustCar 機能紹介・法人向け）
 - 投稿日時: 2026-12-20 19:00 JST
 - テーマ: 製品開発の手法
 - 媒体: X / Instagram / YouTube
@@ -49,7 +49,7 @@ https://zaxel.co.jp/apps/#trustcar
 
 ### 動画の台本（ToolReel 用）
 - 素材: assets/s1.jpg → s2.jpg（縦のまま送る）
-- label: TrustCar 機能紹介 1/8 / name: 社用車の期限
+- label: TrustCar 法人向け / name: 社用車の期限
 - 字幕（課題 → 開発の過程 → 作った機能）
   - 「社用車の期限、」／「Excelの色塗りで追っていた。」
   - 「最初は車検だけ。」／「一覧も画面の奥にあった。」

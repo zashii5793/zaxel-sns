@@ -1,5 +1,5 @@
-# ZX-SNS-31 社用車にいくらかかったか、月末に集めるのが大変（TrustCar 機能紹介 5/8 法人）
-- 投稿日時: 2026-12-27 19:00 JST
+# ZX-SNS-31 社用車にいくらかかったか、月末に集めるのが大変（TrustCar 機能紹介・法人向け）
+- 投稿日時: 2026-12-29 19:00 JST
 - テーマ: 製品開発の手法
 - 媒体: X / Instagram / YouTube
 - 題材: https://zaxel.co.jp/apps/#trustcar
@@ -49,7 +49,7 @@ https://zaxel.co.jp/apps/#trustcar
 
 ### 動画の台本（ToolReel 用）
 - 素材: assets/s1.jpg → s2.jpg（縦のまま送る）
-- label: TrustCar 機能紹介 5/8 / name: 社用車の費用
+- label: TrustCar 法人向け / name: 社用車の費用
 - 字幕（課題 → 開発の過程 → 作った機能）
   - 「社用車の費用、」／「月末に集めて写していた。」
   - 「車検が整備に混ざっていた。」／「試して分かり、分けた。」

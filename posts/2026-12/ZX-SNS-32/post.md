@@ -1,5 +1,5 @@
-# ZX-SNS-32 お客様からの相談、どれを待たせているか分からない（TrustCar 機能紹介 6/8 お店）
-- 投稿日時: 2026-12-28 19:00 JST
+# ZX-SNS-32 お客様からの相談、どれを待たせているか分からない（TrustCar 機能紹介・お店向け）
+- 投稿日時: 2026-12-30 19:00 JST
 - テーマ: 製品開発の手法
 - 媒体: X / Instagram / YouTube
 - 題材: https://zaxel.co.jp/apps/#trustcar
@@ -49,7 +49,7 @@ https://zaxel.co.jp/apps/#trustcar
 
 ### 動画の台本（ToolReel 用）
 - 素材: assets/s1.jpg → s2.jpg（縦のまま送る）
-- label: TrustCar 機能紹介 6/8 / name: 返信待ち
+- label: TrustCar お店向け / name: 返信待ち
 - 字幕（課題 → 開発の過程 → 作った機能）
   - 「お客様からの相談、」／「どれを待たせていますか。」
   - 「返していない相談に、」／「待たせている時間を出す。」

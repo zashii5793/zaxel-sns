@@ -1,5 +1,5 @@
-# ZX-SNS-33 何台もある社用車、お店への相談も1台ずつ（TrustCar 機能紹介 7/8 法人）
-- 投稿日時: 2026-12-29 19:00 JST
+# ZX-SNS-33 何台もある社用車、お店への相談も1台ずつ（TrustCar 機能紹介・法人向け）
+- 投稿日時: 2027-01-01 19:00 JST
 - テーマ: 製品開発の手法
 - 媒体: X / Instagram / YouTube
 - 題材: https://zaxel.co.jp/apps/#trustcar
@@ -48,7 +48,7 @@ https://zaxel.co.jp/apps/#trustcar
 
 ### 動画の台本（ToolReel 用）
 - 素材: assets/s1.jpg → s2.jpg（縦のまま送る）
-- label: TrustCar 機能紹介 7/8 / name: まとめて相談
+- label: TrustCar 法人向け / name: まとめて相談
 - 字幕（課題 → 開発の過程 → 作った機能）
   - 「社用車が何台もあると、」／「相談も1台ずつ。」
   - 「相談したいことを先に選び、」／「車はあとから選ぶ。」

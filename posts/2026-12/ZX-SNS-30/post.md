@@ -1,5 +1,5 @@
-# ZX-SNS-30 車検が近いお客様を、台帳から探すのに手間がかかる（TrustCar 機能紹介 4/8 お店）
-- 投稿日時: 2026-12-26 19:00 JST
+# ZX-SNS-30 車検が近いお客様を、台帳から探すのに手間がかかる（TrustCar 機能紹介・お店向け）
+- 投稿日時: 2026-12-27 19:00 JST
 - テーマ: 製品開発の手法
 - 媒体: X / Instagram / YouTube
 - 題材: https://zaxel.co.jp/apps/#trustcar
@@ -47,7 +47,7 @@ https://zaxel.co.jp/apps/#trustcar
 
 ### 動画の台本（ToolReel 用）
 - 素材: assets/s1.jpg → s2.jpg（縦のまま送る）
-- label: TrustCar 機能紹介 4/8 / name: 車検が近いお客様
+- label: TrustCar お店向け / name: 車検が近いお客様
 - 字幕（課題 → 開発の過程 → 作った機能）
   - 「車検が近いお客様、」／「声をかける順番は？」
   - 「「連絡した」を押すと、」／「ほかのスタッフの一覧から外れる。」

@@ -1,4 +1,4 @@
-# ZX-SNS-28 顧客台帳を、もう一度手で入れ直したくない（TrustCar 機能紹介 2/8 お店）
+# ZX-SNS-28 顧客台帳を、もう一度手で入れ直したくない（TrustCar 機能紹介・お店向け）
 - 投稿日時: 2026-12-22 19:00 JST
 - テーマ: 製品開発の手法
 - 媒体: X / Instagram / YouTube
@@ -49,7 +49,7 @@ https://zaxel.co.jp/apps/#trustcar
 
 ### 動画の台本（ToolReel 用）
 - 素材: assets/s1.jpg → s2.jpg（縦のまま送る）
-- label: TrustCar 機能紹介 2/8 / name: 台帳の取り込み
+- label: TrustCar お店向け / name: 台帳の取り込み
 - 字幕（課題 → 開発の過程 → 作った機能）
   - 「お客様の台帳を、」／「手で入れ直したくない。」
   - 「「髙」の字で」／「変換の部品が落ちた。」

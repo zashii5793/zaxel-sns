@@ -1,5 +1,5 @@
-# ZX-SNS-29 社用車、いまだれが使っているか分かりますか（TrustCar 機能紹介 3/8 法人）
-- 投稿日時: 2026-12-25 19:00 JST
+# ZX-SNS-29 社用車、いまだれが使っているか分かりますか（TrustCar 機能紹介・法人向け）
+- 投稿日時: 2026-12-26 19:00 JST
 - テーマ: 製品開発の手法
 - 媒体: X / Instagram / YouTube
 - 題材: https://zaxel.co.jp/apps/#trustcar
@@ -48,7 +48,7 @@ https://zaxel.co.jp/apps/#trustcar
 
 ### 動画の台本（ToolReel 用）
 - 素材: assets/s1.jpg → s2.jpg（縦のまま送る）
-- label: TrustCar 機能紹介 3/8 / name: 使う人と期間
+- label: TrustCar 法人向け / name: 使う人と期間
 - 字幕（課題 → 開発の過程 → 作った機能）
   - 「社用車、いまだれが」／「使っているか分かりますか。」
   - 「「月・年の予定表で見たい」」／「試している会社の声から。」
