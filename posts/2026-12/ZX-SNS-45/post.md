@@ -1,5 +1,5 @@
 # ZX-SNS-45 その会議、何を決める会議ですか（議題を「問い」に書き換える）
-- 投稿日時: 2026-12-31 19:00 JST
+- 投稿日時: 2027-01-04 19:00 JST
 - テーマ: 仕事術
 - 媒体: X / Instagram / YouTube
 - 出どころ: 公開スライド「会議進行のお作法」（https://speakerdeck.com/zashii/hui-yi-jin-xing-noozuo-fa）
