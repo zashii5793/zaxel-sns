@@ -1,5 +1,5 @@
 # ZX-SNS-32 お客様からの相談、どれを待たせているか分からない（TrustCar 機能紹介・お店向け）
-- 投稿日時: 2026-12-30 19:00 JST
+- 投稿日時: 2027-01-02 19:00 JST
 - テーマ: 製品開発の手法
 - 媒体: X / Instagram / YouTube
 - 題材: https://zaxel.co.jp/apps/#trustcar

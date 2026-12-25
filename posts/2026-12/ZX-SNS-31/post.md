@@ -1,5 +1,5 @@
 # ZX-SNS-31 社用車にいくらかかったか、月末に集めるのが大変（TrustCar 機能紹介・法人向け）
-- 投稿日時: 2026-12-29 19:00 JST
+- 投稿日時: 2026-12-31 19:00 JST
 - テーマ: 製品開発の手法
 - 媒体: X / Instagram / YouTube
 - 題材: https://zaxel.co.jp/apps/#trustcar

@@ -1,5 +1,5 @@
 # ZX-SNS-33 何台もある社用車、お店への相談も1台ずつ（TrustCar 機能紹介・法人向け）
-- 投稿日時: 2027-01-01 19:00 JST
+- 投稿日時: 2027-01-04 19:00 JST
 - テーマ: 製品開発の手法
 - 媒体: X / Instagram / YouTube
 - 題材: https://zaxel.co.jp/apps/#trustcar

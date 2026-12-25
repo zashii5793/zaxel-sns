@@ -1,5 +1,5 @@
 # ZX-SNS-34 代車の貸し出しと、代車の車検の期限を別々に見ている（TrustCar 機能紹介・お店向け）
-- 投稿日時: 2027-01-02 19:00 JST
+- 投稿日時: 2027-01-06 19:00 JST
 - テーマ: 製品開発の手法
 - 媒体: X / Instagram / YouTube
 - 題材: https://zaxel.co.jp/apps/#trustcar

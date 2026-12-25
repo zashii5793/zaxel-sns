@@ -1,5 +1,5 @@
 # ZX-SNS-38 お店からの車検の連絡、予定を見ながら電話していませんか（TrustCar 機能紹介・個人向け）
-- 投稿日時: 2026-12-28 19:00 JST
+- 投稿日時: 2026-12-29 19:00 JST
 - テーマ: 製品開発の手法
 - 媒体: X / Instagram / YouTube
 - 題材: https://zaxel.co.jp/apps/#trustcar
